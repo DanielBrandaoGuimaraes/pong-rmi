@@ -44,7 +44,6 @@ src/pong/common   contrato remoto (PongService), EstadoJogo, exceções, Config
 src/pong/server   PartidaPong (regras + concorrência), PongServiceImpl, ServidorPong
 src/pong/client   ClientePong, PainelConexao, PainelJogo, ConexaoRemota
 src/pong/test     TesteIntegracao
-docs/             relatório técnico (RELATORIO.docx) e diagramas
 ```
 
 ## Roteiro para a defesa (perguntas prováveis)
