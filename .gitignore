@@ -1,0 +1,7 @@
+# compilados e temporários
+out/
+*.class
+fontes.txt
+.DS_Store
+.idea/
+*.iml
